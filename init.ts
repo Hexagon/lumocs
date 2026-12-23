@@ -1,6 +1,6 @@
 // Define Lume and Lumocs versions here
 const lumeVersion = "v3.1.1";
-const lumocsVersion = "0.2.0";
+const lumocsVersion = "0.2.1";
 
 // deno.json template
 const denoJsonTemplate = `{

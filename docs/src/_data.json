@@ -9,7 +9,7 @@
   },
 
   "substitute": {
-    "$LUMOCS_VERSION": "0.2.0",
+    "$LUMOCS_VERSION": "0.2.1",
     "$LUME_VERSION": "v3.1.1"
   },
 

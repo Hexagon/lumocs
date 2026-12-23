@@ -13,7 +13,9 @@ understand the changes at a glance.
 
 <!-- TOC -->
 
-## Deprecated
+## Version 0.2.1
+
+**Deprecated**
 
 - Lumocs is deprecated and no longer developed. Use
   [Ombryt](https://github.com/Hexagon/ombryt) instead, see

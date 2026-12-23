@@ -58,7 +58,7 @@ the scripts to build your site.
   },
   "imports": {
     "lume/": "https://deno.land/x/lume@v3.1.1/",
-    "lumocs/": "https://deno.land/x/lumocs@0.2.0/"
+    "lumocs/": "https://deno.land/x/lumocs@0.2.1/"
   }
 }
 ```
