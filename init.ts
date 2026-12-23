@@ -129,6 +129,10 @@ async function main() {
     return;
   }
 
+  console.error(
+    "Lumocs is deprecated and no longer developed. Use Ombryt instead: https://github.com/Hexagon/ombryt\n",
+  );
+
   // Directory structure
   const rootDir = `./${targetFolder}`;
   const srcDir = `./${targetFolder}/src`;

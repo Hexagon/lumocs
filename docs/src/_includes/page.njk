@@ -1,0 +1,35 @@
+---
+layout: layout/html.njk
+---
+<body>
+  <main>
+    <!-- content -->
+    <div class="grid">
+      <!-- Sidebar -->
+      <aside>
+        <div class="aside-content">
+          {% include "partials/sidebar.njk" %}
+        </div>
+      </aside>
+      <section>
+        <header>
+            {% include "partials/nav.njk" %}
+        </header>
+        <article>
+          <p class="deprecated" role="note">
+            <strong>Lumocs is deprecated</strong> and no longer developed. Use
+            <a href="https://github.com/Hexagon/ombryt">Ombryt</a> instead, a static site generator
+            with a built-in documentation theme. See
+            <a href="https://ombryt.56k.guru/guide/docs-sites/#coming-from-lumocs">Coming from Lumocs</a>.
+          </p>
+          {{ content | safe }}
+        </article>
+      </section>
+    </div>
+  </main>
+  <footer class="container-fluid">
+    <div class="container">
+      {% include "partials/footer.njk" %}
+    </div>
+  </footer>
+</body>
