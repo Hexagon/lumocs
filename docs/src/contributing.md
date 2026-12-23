@@ -7,6 +7,9 @@ nav_order: 4
 
 ---
 
+> Lumocs is deprecated and no longer developed. Contributions are welcome in
+> [Ombryt](https://github.com/Hexagon/ombryt) instead.
+
 Thank you for considering contributing to Lumocs! We value and appreciate your
 help, whether it's through bug reports, feature suggestions, or pull requests.
 This document outlines the standards and guidelines to follow when contributing

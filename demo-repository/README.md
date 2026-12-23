@@ -1,5 +1,9 @@
 # Lumocs Demo Repository
 
+> [!WARNING]
+> Lumocs is deprecated. Use [Ombryt](https://github.com/Hexagon/ombryt) for new
+> sites.
+
 This is the demo repository for [Lumocs](https://github.com/hexagon/lumocs)
 documentation theme for Lume.
 

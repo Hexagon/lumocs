@@ -1,6 +1,6 @@
 // Define Lume and Lumocs versions here
 const lumeVersion = "v3.1.1";
-const lumocsVersion = "0.2.0";
+const lumocsVersion = "0.2.1";
 
 // deno.json template
 const denoJsonTemplate = `{
@@ -128,6 +128,10 @@ async function main() {
     console.log("  --help     : Show this help message (optional)");
     return;
   }
+
+  console.error(
+    "Lumocs is deprecated and no longer developed. Use Ombryt instead: https://github.com/Hexagon/ombryt\n",
+  );
 
   // Directory structure
   const rootDir = `./${targetFolder}`;

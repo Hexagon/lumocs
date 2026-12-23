@@ -1,5 +1,17 @@
 # Lumocs: A Documentation Theme for Lume
 
+> [!WARNING]
+> **Lumocs is deprecated** and no longer developed. Use
+> [Ombryt](https://github.com/Hexagon/ombryt) instead: a static site generator
+> in a single binary, with a built-in documentation theme
+> ([documentation](https://ombryt.56k.guru)).
+>
+> Existing sites keep working with the versions of Lumocs and Lume they are
+> pinned to. Ombryt's `docs` theme builds its navigation from the same `title`,
+> `nav_order` and `parent` front matter, but it does not use Lume, so
+> `_config.ts`, Lume plugins and custom templates do not carry over. See
+> [Coming from Lumocs](https://ombryt.56k.guru/guide/docs-sites/#coming-from-lumocs).
+
 Lumocs is a sleek stand-alone documentation theme for Lume, similar to
 "just-the-docs" for Jekyll. Explore the full details in the
 [Lumocs Documentation](https://lumocs.56k.guru).
